@@ -35,8 +35,8 @@ jobs:
         if: success()
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v0.1.0
-          name: 赛马娘登录器 v0.1.0
+          tag_name: v0.2.0
+          name: 赛马娘登录器 v0.2.0
           body: |
             自动构建产物（debug 签名，可直接侧载）。
           files: app/build/outputs/apk/debug/*.apk
